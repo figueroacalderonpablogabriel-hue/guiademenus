@@ -4,8 +4,8 @@ Bienvenido a la **Guía de Menús Gastronómicos**, una recopilación de menús 
 
 - [Cocina Italiana](menus/italiana.md): Descubre los sabores tradicionales de Italia con platos como pizza, pasta y risotto.
 - [Cocina Mexicana](menus/mexicana.md): Vive la experiencia de México con tacos, enchiladas y margaritas.
-- [Cocina Japonesa](menus/japonesa.md): Sushis, ramen y más delicias niponas.
-- [Cocina India](menus/india.md): Platos especiados como curry y biryani.
+- [Cocina Japonesa](menus/japonesa.md): Sushis, ramen y más delicias .
+- [Cocina India](menus/india.md): Platos especiados como curry .
 - [Cocina China](menus/china.md): Dumplings, pato pekinés y arroz frito.
 - [Cocina Francesa](menus/francesa.md): Crepes, ratatouille y elegantes postres.
 - [Cocina Mediterránea](menus/mediterranea.md): Platos frescos como ensaladas y pescados.
@@ -20,3 +20,4 @@ Bienvenido a la **Guía de Menús Gastronómicos**, una recopilación de menús 
 3. ¡Disfruta de una experiencia culinaria única!
 
 ¡Esperamos que encuentres útil esta guía y que disfrutes preparando estas recetas! 
+EOF
